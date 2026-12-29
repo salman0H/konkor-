@@ -17,7 +17,8 @@
 
 ## ۲. منابع موجود در پوشه محلی (`resources/`)
 
-- هنوز منبع محلی در پوشه `resources/` این درس اضافه نشده است (پس از دانلود منابع، در همین بخش ثبت می‌شوند).
+- کتاب مرجع Computer System Architecture (موریس مانو)
+- کتاب مرجع Computer Organization and Design (پترسون و هنسی — ویرایش چهارم)
 
 ## ۳. رودمپ مطالعه (Study Roadmap)
 

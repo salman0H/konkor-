@@ -16,6 +16,7 @@
 
 ## ۲. منابع موجود در پوشه محلی (`resources/`)
 
+- کتاب مرجع C How to Program (دیتل و دیتل — ویرایش هشتم)
 - کتاب C++ Software Design اثر Klaus Iglberger *(مناسب طراحی پیشرفته C++ — خارج از سرفصل پایه C)*
 
 ## ۳. رودمپ مطالعه (Study Roadmap)
