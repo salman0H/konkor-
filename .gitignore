@@ -1,1 +1,14 @@
+# Local OS files
+.DS_Store
+
+# Past Konkor exam PDFs
 /exams
+
+# All local books, lecture PDFs, and heavy resources (never push to Git)
+**/resources/
+*.pdf
+*.epub
+*.djvu
+*.zip
+*.rar
+*.mp4
